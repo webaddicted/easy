@@ -255,6 +255,9 @@ If it's fail then provide full access from setting to Xcode app terminal app
   * [Apk upload and link](https://www.diawi.com/)
   * [Ads Mob](https://admob.google.com/home/)
   * [For Ads](https://www.app-ads-txt.com/appadstxt/edit)
+  * [Mock API](https://www.mockable.io/a/#/space/demo5424678/rest)
+  * [Vysor](https://www.vysor.io/download/)
+  * [Charles To Check API Call](https://www.charlesproxy.com/download/)
   * [Mock Location](https://play.google.com/store/apps/details?id=ru.gavrikov.mocklocations&hl=en_IN&gl=US)
   * [SHA KEY Steps](https://stackoverflow.com/questions/27609442/how-to-get-the-sha-1-fingerprint-certificate-in-android-studio-for-debug-mode)
     

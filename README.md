@@ -199,11 +199,11 @@ If it's fail then provide full access from setting to Xcode app terminal app
 ### Certificate Generate
 
    * [iOS Profile and Certificate Generate](https://www.youtube.com/watch?v=wSt8VSwwuIs)
-
+     
+    Open keychain in mac -> click on top left -> keychain certificate -> certificate assistance -> Request a certificate from a certificate authority click -> type gmail and save to disk continue.
     Open https://developer.apple.com/account/resources/profiles/add
-    And open profile -> generate profile -> App Store Connect Disruption -> Select Apple ID -> create certificate - > Apple Disruption -> Upload a Certificate Signing Request (CSR) 
-    Open keychain-> click on top left -> keychain certificate -> certificate assistance -> Request a certificate from a certificate authority click -> type gmail and save to disk continue.
-    Then upload save disk file on CSR website -> and download profile certificate.
+    And open profile -> generate profile -> App Store Connect Disruption -> Select Apple ID (if app id is not create then create app id-> provide appname and bundle id in explicit-> continue-> register-> now again open profile and add then you find app id) -> create certificate - > Select Apple Disruption -> Upload keychain wala Certificate Signing Request (CSR) -> continue -> download distribution.cer file.
+    Double click on download Certificate this will open keychain now you set to go in key chain login and certificate top right your certificate is showing.
     If provisioning certificate is not download then again go to profile and generate with name EzeerideProvisioningProfile
 
 ---

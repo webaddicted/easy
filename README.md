@@ -112,6 +112,7 @@ If it's fail then provide full access from setting to Xcode app terminal app
     
     flutterfire configure  recreate iOS folder 
     flutter create -i swift --platforms ios .
+    flutter create --platforms android,ios,web,macos,windows .
     
     flutter build ios
     flutter build apk

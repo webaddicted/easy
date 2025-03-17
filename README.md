@@ -246,6 +246,7 @@ If it's fail then provide full access from setting to Xcode app terminal app
   * [Video to GIF](https://hnet.com/video-to-gif)
   * [Tinypng Compress Image](https://tinypng.com/)
   * [Resize Image](https://resizeimage.net/)
+  * [Multiple Resize Image](https://bulkresizephotos.com/en?type=exact&width=1242&height=2688)
   * [Logo Creator](https://www.freelogoservices.com/)
   * [App Logo](https://app.logo.com/editor/preview?editing_logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19&logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19)
   * [Png Image Crop](https://onlinepngtools.com/crop-png)

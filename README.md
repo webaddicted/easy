@@ -62,10 +62,10 @@
          
     **Upload iOS IPA**
         
-    For 6.7’’ Screenshots(1290*2796) 4-10
-    For 5.5’’ Screenshots(1242*2208) 4-10
-    For 13’’ Screenshots(2048*2732) 4-10
-    For 12.9’’ Screenshots(2048*2732) 4-10
+    For 6.5’’ Screenshots(1242*2688) 4-10
+    For 6.9’’ Screenshots(1320*2868) 4-10
+    For 13’’ Screenshots(2064*2752) 4-10
+
         
     170 character description
     4000 long description

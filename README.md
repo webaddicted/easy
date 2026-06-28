@@ -15,6 +15,7 @@ A comprehensive guide for Android and iOS app development, deployment, and resou
 3. Short Description - 80 characters maximum
 4. Long Description - Up to 4000 words
 5. App Icon - 512×512px and 1024×500px
+best size for both (1080*2460px)
 6. Mobile Screenshots - 720×1600px (2-8 screenshots)
 7. Tablet Screenshots - 1080×1920px (2-8 screenshots)
 8. Email - Developer contact email

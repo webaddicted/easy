@@ -498,25 +498,25 @@ Add to `ios/Runner/Info.plist`:
   * [Claude](https://claude.ai/new)
 
 ## Development Tool
-    * [Firebase Console: Analytic, Auth, Crashlatic, Notification](https://console.firebase.google.com/?pli=1)
-    * [Posthog: Analytic](https://us.posthog.com/project)
-    * [Appsflyer: Events](https://hq1.appsflyer.com/apps)
-    * [Supabase: Auth, Database, storage](https://supabase.com/dashboard)
-    * [Resend: Send Mail](https://resend.com/emails)
-    * [Vercel: Deployment](https://vercel.com/)
-    * [Clerk: Authentication](https://dashboard.clerk.com/apps)
-    * [GitHub:Version Control](https://github.com/)
-    * [Stitch: Design](https://stitch.withgoogle.com/)
+  * [Firebase Console: Analytic, Auth, Crashlatic, Notification](https://console.firebase.google.com/?pli=1)
+  * [Posthog: Analytic](https://us.posthog.com/project)
+  * [Appsflyer: Events](https://hq1.appsflyer.com/apps)
+  * [Supabase: Auth, Database, storage](https://supabase.com/dashboard)
+  * [Resend: Send Mail](https://resend.com/emails)
+  * [Vercel: Deployment](https://vercel.com/)
+  * [Clerk: Authentication](https://dashboard.clerk.com/apps)
+  * [GitHub:Version Control](https://github.com/)
+  * [Stitch: Design](https://stitch.withgoogle.com/)
     
     
 ## Chrome Extension
-    * Free VPN & Proxy For Chrome - VPNLY
-    * GoFullPage - Full Page Screen Capture
-    * Medium Unlock
-    * Price History - Price Tracker
-    * uBlock Origin Lite
-    * WA Web Plu
-    * WebCRX
+  * Free VPN & Proxy For Chrome - VPNLY
+  * GoFullPage - Full Page Screen Capture
+  * Medium Unlock
+  * Price History - Price Tracker
+  * uBlock Origin Lite
+  * WA Web Plu
+  * WebCRX
     
     
 

@@ -423,9 +423,7 @@ Add to `ios/Runner/Info.plist`:
 
 ### UI Design Library
 
-   * [Awesome UI Design](https://github.com/thanhtoan1196/awesome-android-ui)
    * [Awesome Android](https://github.com/vimalcvs/Awesome-Android-UI#UI)
-   * [Awesome UI](https://github.com/XPGSnail/awesome-android-ui)
 
 ### Coding library
 
@@ -442,32 +440,24 @@ Add to `ios/Runner/Info.plist`:
   * [Video to GIF](https://www.onlineconverter.com/video-to-gif)
   * [Video to GIF](https://hnet.com/video-to-gif)
   * [Tinypng Compress Image](https://tinypng.com/)
-  * [Resize Image](https://resizeimage.net/)
+  * [Resize Image](https://resizeimage.com/)
   * [Multiple Resize Image](https://bulkresizephotos.com/en?type=exact&width=1242&height=2688)
   * [Logo Creator](https://www.freelogoservices.com/)
   * [App Logo](https://app.logo.com/editor/preview?editing_logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19&logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19)
   * [Png Image Crop](https://onlinepngtools.com/crop-png)
   * [Image Create For PlayStore](https://www.appstorescreenshot.com/)
   * [Merge Image Horizontally](https://www.filesmerge.com/merge-images)
-  * [Fake Mail](https://www.mailinator.com/)
-  * [Fake Mail](https://yopmail.com/en/wm)
-  * [Fake OTP](http://receivefreesms.com/)
-  * [Fake OTP](https://www.freeonlinephone.org/)
-  * [Fake OTP and mail](Use Telegram Channel)
-  * [Apk upload and link](https://www.diawi.com/)
+  * [Mail Testing: Mailinator](https://www.mailinator.com/)
+  * [Mail Testing: Yopmail](https://yopmail.com/en/wm)
+  * [OTP Testing: receivefreesms](http://receivefreesms.com/)
+  * [OTP Testing: freeonlinephone](https://www.freeonlinephone.org/)
+  * [Diawi: Apk upload and link](https://www.diawi.com/)
   * [Ads Mob](https://admob.google.com/home/)
-  * [For Ads](https://www.app-ads-txt.com/appadstxt/edit)
-  * [Mock API](https://www.mockable.io/a/#/space/demo5424678/rest)
-  * [Vysor](https://www.vysor.io/download/)
+  * [For Ads File](https://www.app-ads-txt.com/appadstxt/edit)
+  * [mockable: Mock API](https://www.mockable.io/a/#/space/demo5424678/rest)
+  * [Vysor: screen share mocable](https://www.vysor.io/download/)
   * [Charles To Check API Call](https://www.charlesproxy.com/download/)
   * [Mock Location](https://play.google.com/store/apps/details?id=ru.gavrikov.mocklocations&hl=en_IN&gl=US)
-  * [SHA KEY Steps](https://stackoverflow.com/questions/27609442/how-to-get-the-sha-1-fingerprint-certificate-in-android-studio-for-debug-mode)
-    
-         1) Click on the gradle. Top right on the Android Studio. As you can see in this picture.
-         2) Now click on icon as seen in below picture. A new searchable windows/screen will open.
-         3) Now type,gradle signingreport and press Enter to start generating SHA KEY as seen in below.
-         4) Your SHA Key will generate as seen in this picture. Using these steps you can generate SHA KEY in Android Studio 4.2.
-    
 
 ## Beautiful UI design
 

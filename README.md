@@ -457,6 +457,12 @@ Add to `ios/Runner/Info.plist`:
   * [mockable: Mock API](https://www.mockable.io/a/#/space/demo5424678/rest)
   * [Vysor: screen share mocable](https://www.vysor.io/download/)
   * [Charles To Check API Call](https://www.charlesproxy.com/download/)
+        Connect with same ip then open in mobile : chls.pro/ssl download CA certification and install in mobile in CA certificate.
+        Setup: 
+          SSL Proxy add * and enable
+          MacOS proxy disable
+          Allow listing enable and add *
+    
   * [Mock Location](https://play.google.com/store/apps/details?id=ru.gavrikov.mocklocations&hl=en_IN&gl=US)
 
 ## Beautiful UI design

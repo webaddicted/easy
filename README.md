@@ -5,6 +5,14 @@ A comprehensive guide for Android and iOS app development, deployment, and resou
 ## Tags
 `android` `ios` `flutter` `development` `mobile-app` `app-store` `play-store` `deployment` `testing` `cocoapods` `xcode` `android-studio` `dart` `firebase` `permissions` `certificates` `provisioning` `build` `release` `debug` `ui-design` `resources`
 
+## WIFI ADB
+      adb kill-server && adb start-server && adb connect 192.168.1.6:40445
+
+Pair with device 
+
+      adb kill-server && adb start-server && adb pair 192.168.1.6:42261 843823
+
+
 ---
 
 ## 📱 Android App Store Requirements

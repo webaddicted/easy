@@ -1,221 +1,216 @@
-# EasyLife - Complete Development Guide
+<div align="center">
 
-A comprehensive guide for Android and iOS app development, deployment, and resources. This documentation covers everything from initial project setup to final app store submission for both Android and iOS platforms. It includes detailed Flutter commands, iOS configuration steps, Android Play Store requirements, and essential development tools. Whether you're a beginner or experienced developer, this guide provides step-by-step instructions for mobile app development, testing, and deployment processes. From CocoaPods installation to Firebase configuration, from permission setup to certificate generation - everything you need to know for successful mobile app development.
+# 📱 EasyLife — Complete Mobile Development Guide
 
-## Tags
-`android` `ios` `flutter` `development` `mobile-app` `app-store` `play-store` `deployment` `testing` `cocoapods` `xcode` `android-studio` `dart` `firebase` `permissions` `certificates` `provisioning` `build` `release` `debug` `ui-design` `resources`
+**Everything you need to build, test, and ship Flutter apps to Google Play and the App Store.**
 
-## WIFI ADB
-      adb kill-server && adb start-server && adb connect 192.168.1.6:40445
+`android` · `ios` · `flutter` · `dart` · `firebase` · `xcode` · `android-studio` · `cocoapods` · `play-store` · `app-store` · `certificates` · `deployment` · `testing` · `ui-design` · `resources`
 
-Pair with device 
-
-      adb kill-server && adb start-server && adb pair 192.168.1.6:42261 843823
-
+</div>
 
 ---
 
-## 📱 Android App Store Requirements
+## 📚 Table of Contents
+
+1. [Wi-Fi ADB](#-wi-fi-adb)
+2. [Android Play Store Requirements](#-android-play-store-requirements)
+3. [Android Closed Testing Answers](#-android-closed-testing-answers)
+4. [Essential Flutter Commands](#-essential-flutter-commands)
+5. [iOS Development Guide](#-ios-development-guide)
+6. [iOS Permissions](#-ios-permissions)
+7. [iOS Certificates & Provisioning](#-ios-certificates--provisioning)
+8. [Developer Resources](#-developer-resources)
+9. [Tools & Utilities](#-tools--utilities)
+10. [Flutter UI Inspiration](#-flutter-ui-inspiration)
+11. [AI Coding Assistants](#-ai-coding-assistants)
+12. [Claude Skills](#-claude-skills)
+13. [Development Platforms](#-development-platforms)
+14. [Software & Chrome Extensions](#-software--chrome-extensions)
+
+---
+
+## 📶 Wi-Fi ADB
+
+**Pair with a device** (first time):
+
+```bash
+adb kill-server && adb start-server && adb pair 192.168.1.6:42261 843823
+```
+
+**Connect to a paired device:**
+
+```bash
+adb kill-server && adb start-server && adb connect 192.168.1.6:40445
+```
+
+> 💡 The IP, port, and pairing code change each session — copy them from **Developer Options → Wireless debugging** on the phone.
+
+---
+
+## 🤖 Android Play Store Requirements
 
 ### Essential Information
-1. App Name - Your application name
-2. Package Name - Unique identifier (e.g., com.yourcompany.appname)
-3. Short Description - 80 characters maximum
-4. Long Description - Up to 4000 words
-5. App Icon - 512×512px and 1024×500px
-best size for both (1080*2460px)
-6. Mobile Screenshots - 720×1600px (2-8 screenshots)
-7. Tablet Screenshots - 1080×1920px (2-8 screenshots)
-8. Email - Developer contact email
-9. Mobile Number - Developer contact number
-10. Privacy Policy URL - Required for app approval
-11. App Category - Select appropriate category
-12. Login Details - For Play Store testing
-13. Account Deletion URL - Required for user data management
-14. Features - List features like photo/video upload, webview, location, file upload, financial transactions, etc.
 
-### Screenshot Requirements
-- Format: PNG or JPEG
-- Size: Up to 8 MB each
-- Aspect Ratio: 16:9 or 9:16
-- Dimensions: Between 320px and 3,840px per side
+| # | Item | Details |
+|---|------|---------|
+| 1 | **App Name** | Your application name |
+| 2 | **Package Name** | Unique identifier, e.g. `com.yourcompany.appname` |
+| 3 | **Short Description** | Max 80 characters |
+| 4 | **Long Description** | Max 4,000 characters |
+| 5 | **App Icon** | 512 × 512 px |
+| 6 | **Feature Graphic** | 1024 × 500 px |
+| 7 | **Mobile Screenshots** | 720 × 1600 px (2–8 images) — 1080 × 2460 px also works well |
+| 8 | **Tablet Screenshots** | 1080 × 1920 px (2–8 images) |
+| 9 | **Email** | Developer contact email |
+| 10 | **Mobile Number** | Developer contact number |
+| 11 | **Privacy Policy URL** | Required for approval |
+| 12 | **App Category** | Choose the most relevant category |
+| 13 | **Login Details** | Test credentials for Play Store reviewers |
+| 14 | **Account Deletion URL** | Required for user data management |
+| 15 | **Features** | Photo/video upload, WebView, location, file upload, financial transactions, etc. |
 
-## 🧪 Android Closed Testing Details
+### Screenshot Rules
 
-### Testing Questions & Answers
+| Rule | Value |
+|------|-------|
+| Format | PNG or JPEG |
+| Max size | 8 MB each |
+| Aspect ratio | 16:9 or 9:16 |
+| Dimensions | 320 px – 3,840 px per side |
 
-How did you recruit users for your closed test? Friends and family members helped me test my app.
+---
 
-How easy was it to recruit testers for your app? Easy
+## 🧪 Android Closed Testing Answers
 
-Describe the engagement you received from testers Most of my testers have tested all the features.
+<details>
+<summary><b>Click to expand sample answers</b></summary>
 
-Provide a summary of the feedback that you received I collected feedback through the Play Store section. Most testers were happy to have the app on their devices.
+<br>
 
-Who is the intended audience of your app? Anyone who wants to translate text, speech, or images to Telugu language or vice versa.
+**How did you recruit users for your closed test?**
+> Friends and family members helped me test my app.
 
-Describe how your app provides value to users My app is useful for end users. It's free and easy to use.
+**How easy was it to recruit testers for your app?**
+> Easy
 
-How many installs in first year? 10k-100k
+**Describe the engagement you received from testers.**
+> Most of my testers have tested all the features.
 
-What changes did you make to your app based on what you learned during closed testing? Fixed UI issues for battery saver mode.
+**Provide a summary of the feedback that you received.**
+> I collected feedback through the Play Store section. Most testers were happy to have the app on their devices.
 
-How did you decide that your app is ready for production? All features were tested thoroughly. No issues or crashes were found during closed testing.
-      
+**Who is the intended audience of your app?**
+> Anyone who wants to translate text, speech, or images to Telugu or vice versa.
+
+**Describe how your app provides value to users.**
+> My app is useful for end users. It's free and easy to use.
+
+**How many installs do you expect in the first year?**
+> 10K – 100K
+
+**What changes did you make based on closed testing?**
+> Fixed UI issues for battery saver mode.
+
+**How did you decide that your app is ready for production?**
+> All features were tested thoroughly. No issues or crashes were found during closed testing.
+
+</details>
+
 ---
 
 ## 🚀 Essential Flutter Commands
 
-### Project Setup & Creation
+### 🏗️ Project Setup
+
 ```bash
-# Create new Flutter project
+# Create a new project
 flutter create my_app
 
-# Create project with specific platforms
+# Create with specific platforms
 flutter create --platforms android,ios,web,macos,windows my_app
 
 # Create iOS project with Swift
 flutter create -i swift --platforms ios my_app
 
-# Add platforms to existing project
+# Add platforms to an existing project
 flutter create --platforms web .
 flutter create --platforms android,ios,web,macos,windows .
 ```
 
-### Development Commands
+### ▶️ Run
+
 ```bash
-# Run app in debug mode
-flutter run
-
-# Run app in release mode
-flutter run --release
-
-# Run app on specific device
-flutter run -d device_id
-
-# Run app with specific flavor
-flutter run --flavor production
-
-# Hot reload (press 'r' in terminal)
-# Hot restart (press 'R' in terminal)
+flutter run                        # Debug mode
+flutter run --release              # Release mode
+flutter run -d <device_id>         # Specific device
+flutter run --flavor production    # Specific flavor
 ```
 
-### Building Applications
+> ⌨️ While running: press **`r`** for hot reload, **`R`** for hot restart.
+
+### 📦 Build
+
+| Platform | Command |
+|----------|---------|
+| Android APK | `flutter build apk` |
+| Android APK (flavor) | `flutter build apk --flavor production` |
+| Android App Bundle | `flutter build appbundle` |
+| iOS | `flutter build ios` |
+| iOS (release) | `flutter build ios --release` |
+| Web | `flutter build web --release` |
+| macOS | `flutter build macos` |
+| Windows | `flutter build windows` |
+| Linux | `flutter build linux` |
+
+### 📥 Packages & Code Generation
+
 ```bash
-# Build APK for Android
-flutter build apk
+flutter pub get                    # Install packages
+flutter pub upgrade                # Upgrade packages
+flutter pub add <package_name>     # Add a package
+flutter pub remove <package_name>  # Remove a package
 
-# Build APK with specific flavor
-flutter build apk --flavor production
-
-# Build App Bundle for Play Store
-flutter build appbundle
-
-# Build iOS app
-flutter build ios
-
-# Build iOS app for release
-flutter build ios --release
-
-# Build web app
-flutter build web
-
-# Build web app for release
-flutter build web --release
-
-# Build macOS app
-flutter build macos
-
-# Build Windows app
-flutter build windows
-
-# Build Linux app
-flutter build linux
-```
-
-### Package Management
-```bash
-# Get packages
-flutter pub get
-
-# Upgrade packages
-flutter pub upgrade
-
-# Add package
-flutter pub add package_name
-
-# Remove package
-flutter pub remove package_name
-
-# Generate code (for build_runner)
+# Code generation (build_runner)
 flutter pub run build_runner build
-
-# Clean and regenerate
 flutter pub run build_runner build --delete-conflicting-outputs
 ```
 
-### Testing Commands
+### ✅ Testing
+
 ```bash
-# Run all tests
-flutter test
-
-# Run specific test file
-flutter test test/widget_test.dart
-
-# Run tests with coverage
-flutter test --coverage
-
-# Run integration tests
-flutter test integration_test/
+flutter test                           # All tests
+flutter test test/widget_test.dart     # Single file
+flutter test --coverage                # With coverage
+flutter test integration_test/         # Integration tests
 ```
 
-### Device Management
+### 📲 Devices & Emulators
+
 ```bash
-# List connected devices
-flutter devices
+flutter devices                            # List connected devices
+flutter emulators                          # List emulators
+flutter emulators --launch <emulator_id>   # Launch emulator
 
-# List available emulators
-flutter emulators
-
-# Launch emulator
-flutter emulators --launch emulator_id
-
-# Enable web support
 flutter config --enable-web
-
-# Enable desktop support
 flutter config --enable-macos-desktop
 flutter config --enable-windows-desktop
 flutter config --enable-linux-desktop
 ```
 
-### Debugging & Analysis
+### 🩺 Debugging & Maintenance
+
 ```bash
-# Analyze code
-flutter analyze
-
-# Check for issues
-flutter doctor
-
-# Check doctor with verbose output
-flutter doctor -v
-
-# Clean project
-flutter clean
-
-# Get Flutter version
-flutter --version
-
-# Upgrade Flutter
-flutter upgrade
+flutter analyze      # Static analysis
+flutter doctor -v    # Environment check (verbose)
+flutter clean        # Clean build output
+flutter --version    # Show version
+flutter upgrade      # Upgrade Flutter SDK
 ```
 
-### Firebase Integration
-```bash
-# Configure Firebase
-flutterfire configure
+### 🔥 Firebase
 
-# Configure for specific platforms
+```bash
+flutterfire configure
 flutterfire configure --platforms=android,ios,web
 ```
 
@@ -223,118 +218,115 @@ flutterfire configure --platforms=android,ios,web
 
 ## 🍎 iOS Development Guide
 
-### App Store Connect Requirements
+### 👤 Apple Developer Account Info
 
-#### Account Information
-- Name - Developer name
-- Date of Birth - Required for verification
-- Email - Primary contact email
-- Mobile Number - Contact number
-- UPI - Payment method
-- Address - Physical address
+- **Name** — Developer name
+- **Date of Birth** — Required for verification
+- **Email** — Primary contact
+- **Mobile Number** — Contact number
+- **UPI** — Payment method
+- **Address** — Physical address
 
-#### App Store Assets
-- iOS IPA File - Upload your built application
-- Screenshots - Multiple sizes required:
-  - 6.5" Screenshots: 1242×2688px (4-10 images)
-  - 6.9" Screenshots: 1320×2868px (4-10 images)
-  - 13" Screenshots: 2064×2752px (4-10 images)
-- App Description - 170 characters maximum
-- Long Description - Up to 4000 characters
-- Keywords - For App Store optimization
-- Support URL - Customer support link
-- App Logo - 1800×1200px
-- Contact Information - Name, number, email
-- App Store Credentials - For testing purposes
-- Privacy Policy URL - Required for approval
+### 🖼️ App Store Connect Assets
 
-### iOS Setup Process
+| Item | Details |
+|------|---------|
+| **IPA File** | Your built application |
+| **6.5" Screenshots** | 1242 × 2688 px (4–10 images) |
+| **6.9" Screenshots** | 1320 × 2868 px (4–10 images) |
+| **13" iPad Screenshots** | 2064 × 2752 px (4–10 images) |
+| **Promotional Text** | Max 170 characters |
+| **Description** | Max 4,000 characters |
+| **Keywords** | For App Store optimization |
+| **Support URL** | Customer support link |
+| **App Logo** | 1800 × 1200 px |
+| **Contact Info** | Name, number, email |
+| **Review Credentials** | Test login for Apple reviewers |
+| **Privacy Policy URL** | Required for approval |
 
-#### Step 1: Project Setup
+### 🛠️ iOS Setup — Step by Step
+
+#### Step 1 · Recreate the iOS folder
+
 ```bash
-# Remove iOS folder and recreate
 rm -rf ios
 flutter create -i swift --platforms ios .
-    flutter create --platforms web .
 ```
 
-#### Step 2: CocoaPods Installation
-```bash
-# Install CocoaPods
-    sudo gem install cocoapods
-    sudo gem install activesupport -v 6.1.7.7
+#### Step 2 · Install CocoaPods
 
-# Verify installation
-    ruby -v
-    gem -v
-    gem update --system
+```bash
+sudo gem install cocoapods
+sudo gem install activesupport -v 6.1.7.7
+
+# Verify
+ruby -v
+gem -v
+gem update --system
 ```
 
-#### Step 3: Pod Management
+#### Step 3 · Manage Pods
+
 ```bash
-# Navigate to iOS folder
 cd ios
 
-# Install pods
+pod init                 # Only if Podfile doesn't exist
 pod install
-    pod clean 
-    pod install
-    pod update
+pod update
 
-# If Podfile doesn't exist
-pod init
+# If pods are broken
+pod cache clean --all
 pod install
 ```
 
-#### Step 4: Environment Setup
+#### Step 4 · Add Flutter to PATH
+
 ```bash
-# Add Flutter to PATH
 export PATH="$PATH:/Users/mac/Desktop/flutter/bin"
 export PATH="$PATH:/Users/deepak.sharma/flutter/bin"
-
-# Build iOS app
-    flutter build ios
 ```
 
-#### Step 5: Xcode Configuration
-If build fails, provide full access to Xcode:
-1. Go to System Preferences → Security & Privacy → Privacy
-2. Grant access to Terminal and Xcode
-3. Add build script in Xcode:
-   ```
-   /bin/sh "$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh" build
-   ```
-   Location: Runner → Build Phases → Run Script
+#### Step 5 · Xcode Configuration
 
-#### Step 6: Firebase Configuration
+If the build fails, give Xcode full access:
+
+1. Open **System Settings → Privacy & Security**
+2. Grant access to **Terminal** and **Xcode**
+3. In Xcode, go to **Runner → Build Phases → Run Script** and add:
+
 ```bash
-# Configure Firebase
+/bin/sh "$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh" build
+```
+
+#### Step 6 · Firebase
+
+```bash
 flutterfire configure
-
-# Recreate iOS folder if needed
-    flutter create -i swift --platforms ios .
-    flutter create --platforms android,ios,web,macos,windows .
 ```
-    
-#### Step 7: Build Commands
+
+#### Step 7 · Build & Run
+
 ```bash
-# Build for different platforms
-    flutter build ios
-    flutter build apk
-    flutter build web --release
-
-# Run in release mode
-    flutter run --release 
+flutter build ios
+flutter build apk
+flutter build web --release
+flutter run --release
 ```
 
-### Migration & Code Generation
-- Flutter Migration: [Dart 3 Migration Guide](https://dart.dev/resources/dart-3-migration)
-- Code Generation: `flutter pub run build_runner build`
+### 🔄 Migration
 
-### iOS Permissions Configuration
+- **Dart 3:** [Dart 3 Migration Guide](https://dart.dev/resources/dart-3-migration)
+- **Code generation:** `flutter pub run build_runner build`
 
-#### Location Permissions
-Add to `ios/Runner/Info.plist`:
+---
+
+## 🔐 iOS Permissions
+
+Add these keys to `ios/Runner/Info.plist`.
+
+<details>
+<summary><b>📍 Location</b></summary>
+
 ```xml
 <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 <string>This app uses your location to offer location specific deals. It's completely private and secure.</string>
@@ -346,186 +338,275 @@ Add to `ios/Runner/Info.plist`:
 <string>This app uses your location to offer location specific deals. It's completely private and secure.</string>
 ```
 
-#### Camera Permission
+</details>
+
+<details>
+<summary><b>📷 Camera</b></summary>
+
 ```xml
 <key>NSCameraUsageDescription</key>
 <string>This app uses Camera to customize their profile picture. This information is not shared anywhere.</string>
 ```
 
-#### Photos & Microphone Permissions
+</details>
+
+<details>
+<summary><b>🖼️ Photos & 🎙️ Microphone</b></summary>
+
 ```xml
 <key>NSMicrophoneUsageDescription</key>
-<string>This app require permission to access microphone</string>
+<string>This app requires permission to access the microphone.</string>
 <key>NSPhotoLibraryAddUsageDescription</key>
-<string>This app uses Camera to customize their profile picture. This information is not shared anywhere</string>
+<string>This app uses Photos to customize their profile picture. This information is not shared anywhere.</string>
 <key>NSPhotoLibraryUsageDescription</key>
-<string>This app uses Camera to customize their profile picture. This information is not shared anywhere</string>
+<string>This app uses Photos to customize their profile picture. This information is not shared anywhere.</string>
 ```
 
+</details>
 
-### Update Pod File (In Bottom)
+<details>
+<summary><b>⚙️ Podfile — <code>permission_handler</code> config (add at the bottom)</b></summary>
 
-        
-    post_install do |installer|
-      installer.pods_project.targets.each do |target|
-        target.build_configurations.each do |config|
-              config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
-                '$(inherited)',
-    
-                ## dart: PermissionGroup.camera
-                'PERMISSION_CAMERA=1',
-    
-                ## dart: PermissionGroup.photos
-                'PERMISSION_PHOTOS=1',
-    
-                ## dart: [PermissionGroup.location, PermissionGroup.locationAlways, PermissionGroup.locationWhenInUse]
-                'PERMISSION_LOCATION=1',
-    
-                ## dart: PermissionGroup.contacts
-                'PERMISSION_CONTACTS=1',
-    
-                ## dart: PermissionGroup.microphone
-                'PERMISSION_MICROPHONE=1',
-    
-                ## dart: PermissionGroup.notification
-                'PERMISSION_NOTIFICATIONS=1',
-    
-                ## dart: PermissionGroup.mediaLibrary
-                'PERMISSION_MEDIA_LIBRARY=1',
-    
-                ## dart: PermissionGroup.bluetooth
-                'PERMISSION_BLUETOOTH=1',
-    
-                ]
-            end
-            flutter_additional_ios_build_settings(target)
-      end
+```ruby
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
+        '$(inherited)',
+
+        ## dart: PermissionGroup.camera
+        'PERMISSION_CAMERA=1',
+
+        ## dart: PermissionGroup.photos
+        'PERMISSION_PHOTOS=1',
+
+        ## dart: [PermissionGroup.location, PermissionGroup.locationAlways, PermissionGroup.locationWhenInUse]
+        'PERMISSION_LOCATION=1',
+
+        ## dart: PermissionGroup.contacts
+        'PERMISSION_CONTACTS=1',
+
+        ## dart: PermissionGroup.microphone
+        'PERMISSION_MICROPHONE=1',
+
+        ## dart: PermissionGroup.notification
+        'PERMISSION_NOTIFICATIONS=1',
+
+        ## dart: PermissionGroup.mediaLibrary
+        'PERMISSION_MEDIA_LIBRARY=1',
+
+        ## dart: PermissionGroup.bluetooth
+        'PERMISSION_BLUETOOTH=1',
+      ]
     end
+    flutter_additional_ios_build_settings(target)
+  end
+end
+```
 
-### Certificate Generate
-
-   * [iOS Profile and Certificate Generate](https://www.youtube.com/watch?v=wSt8VSwwuIs)
-     
-    Open keychain in mac -> click on top left -> keychain certificate -> certificate assistance -> Request a certificate from a certificate authority click -> type gmail and save to disk continue.
-    Open https://developer.apple.com/account/resources/profiles/add
-    And open profile -> generate profile -> App Store Connect Disruption -> Select Apple ID (if app id is not create then create app id-> provide appname and bundle id in explicit-> continue-> register-> now again open profile and add then you find app id) -> create certificate - > Select Apple Disruption -> Upload keychain wala Certificate Signing Request (CSR) -> continue -> download distribution.cer file.
-    Double click on download Certificate this will open keychain now in key chain login and certificate top right your certificate is showing.
-    If provisioning certificate is not download then again go to profile and generate with name EzeerideProvisioningProfile
-
-    Now create app with bundle id name.
-    
+</details>
 
 ---
 
-### iOS Icon Generator (Drag & Drop runner -> Assets)
+## 📜 iOS Certificates & Provisioning
 
-[App Icon](https://www.appicon.co/)
+🎥 **Video walkthrough:** [iOS Profile and Certificate Generation](https://www.youtube.com/watch?v=wSt8VSwwuIs)
 
-### Developer Account 
-[Apple Developer Account](https://developer.apple.com/account)
+#### 1 · Create a Certificate Signing Request (CSR)
 
-[Apple Support](https://getsupport.apple.com/products)
+1. Open **Keychain Access** on your Mac.
+2. Menu: **Keychain Access → Certificate Assistant → Request a Certificate From a Certificate Authority**.
+3. Enter your email, choose **Saved to disk**, and click **Continue**.
 
+#### 2 · Create an App ID (if not already created)
 
-## Other Assets
+1. Go to [Apple Developer → Identifiers](https://developer.apple.com/account/resources/identifiers/list).
+2. Add a new **App ID** → enter the app name and an **explicit** bundle ID → **Continue** → **Register**.
 
-### UI Design Library
+#### 3 · Create a Distribution Certificate
 
-   * [Awesome Android](https://github.com/vimalcvs/Awesome-Android-UI#UI)
+1. Go to **Certificates → +** → select **Apple Distribution**.
+2. Upload the CSR from Step 1 → **Continue**.
+3. Download `distribution.cer` and **double-click** it — it will appear in Keychain under **login → My Certificates**.
 
-### Coding library
+#### 4 · Create a Provisioning Profile
 
-   * [Awesome Code](https://github.com/JStumpp/awesome-android)
+1. Open [Apple Developer → Profiles → Add](https://developer.apple.com/account/resources/profiles/add).
+2. Choose **App Store Connect (Distribution)** → select your App ID → select your certificate.
+3. Name it (e.g. `EzeerideProvisioningProfile`) → **Generate** → **Download**.
 
+#### 5 · Create the App
 
-### Image Resources
+Create the app in **App Store Connect** using the same bundle ID.
 
-   * [icons8](https://icons8.com/illustrations)
-   * [undraw](https://undraw.co/illustrations)
+---
 
-### Convert Video into GIF
- 
-  * [Video to GIF](https://www.onlineconverter.com/video-to-gif)
-  * [Video to GIF](https://hnet.com/video-to-gif)
-  * [Tinypng Compress Image](https://tinypng.com/)
-  * [Resize Image](https://resizeimage.com/)
-  * [Multiple Resize Image](https://bulkresizephotos.com/en?type=exact&width=1242&height=2688)
-  * [Logo Creator](https://www.freelogoservices.com/)
-  * [App Logo](https://app.logo.com/editor/preview?editing_logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19&logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19)
-  * [Png Image Crop](https://onlinepngtools.com/crop-png)
-  * [Image Create For PlayStore](https://www.appstorescreenshot.com/)
-  * [Merge Image Horizontally](https://www.filesmerge.com/merge-images)
-  * [Mail Testing: Mailinator](https://www.mailinator.com/)
-  * [Mail Testing: Yopmail](https://yopmail.com/en/wm)
-  * [OTP Testing: receivefreesms](http://receivefreesms.com/)
-  * [OTP Testing: freeonlinephone](https://www.freeonlinephone.org/)
-  * [Diawi: Apk upload and link](https://www.diawi.com/)
-  * [Ads Mob](https://admob.google.com/home/)
-  * [For Ads File](https://www.app-ads-txt.com/appadstxt/edit)
-  * [mockable: Mock API](https://www.mockable.io/a/#/space/demo5424678/rest)
-  * [Vysor: screen share mocable](https://www.vysor.io/download/)
-  * [Charles To Check API Call](https://www.charlesproxy.com/download/)
-        Connect with same ip then open in mobile : chls.pro/ssl download CA certification and install in mobile in CA certificate.
-        Setup: 
-          SSL Proxy add * and enable
-          MacOS proxy disable
-          Allow listing enable and add *
-    
-  * [Mock Location](https://play.google.com/store/apps/details?id=ru.gavrikov.mocklocations&hl=en_IN&gl=US)
+## 🧰 Developer Resources
 
-## Beautiful UI design
+### 🍏 Apple
 
-  * [UI](https://github.com/lohanidamodar/flutter_ui_challenges)
-  * [Awesome Flutter UI](https://github.com/basarozcan/awesome-flutter)
-  * [Flutter Design](https://github.com/Solido/awesome-flutter)
-  * [Design](https://github.com/avirias/awesome-flutter)
-  * [Flutter UI](https://github.com/avirias/flutter_ui_challenges)
-  * [UI Kit](https://github.com/avirias/Flutter-UI-Kit)
-  * [Flutter packages](https://github.com/leisim/awesome-flutter-packages)
-  * [UI Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates)
-  * [UI Design Page](https://github.com/basarozcan/awesome-flutter)
-  * [UI Design Pages](https://github.com/kalismeras61/flutter_awesome_design_pages)
-  * [Flutter Apps](https://github.com/pacifio/flutter_apps)
+- [Apple Developer Account](https://developer.apple.com/account)
+- [Apple Support](https://getsupport.apple.com/products)
+- [App Icon Generator](https://www.appicon.co/) — drag & drop output into `Runner → Assets`
 
+### 🎨 UI & Code Libraries
 
+- [Awesome Android UI](https://github.com/vimalcvs/Awesome-Android-UI#UI)
+- [Awesome Android](https://github.com/JStumpp/awesome-android)
 
-## Free Software for android and mac and windows
-  * [Free Software](https://filecr.com/en/?id=666012000000)
-  * [DiskGenius For Partition](https://filecr.com/windows/diskgenius/)
-  * [Whatsapp Web Blur Extension](https://wawplus.com)
-  * [ublock](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
-  * [FlashCart](https://chromewebstore.google.com/detail/flashcart/behajodknfkalocmakpbpapalblbinok)
-  * [QuillBot](https://chromewebstore.google.com/detail/quillbot-ai-writing-and-g/iidnbdjijdkbmajdffnidomddglmieko)
-  * [Flipkart & Amazon Flash Sale](https://chromewebstore.google.com/detail/flipkart-amazon-flash-sal/jdndlnfepifglbjmdmplkjlohafgjfak)
-  * 
+### 🖌️ Illustrations
 
-## Code AI
-  * [Chat Gpt](https://chat.openai.com/)
-  * [Cursor](https://www.cursor.com/)
-  * [Deepseek](https://chat.deepseek.com/)
-  * [Claude](https://claude.ai/new)
+- [Icons8 Illustrations](https://icons8.com/illustrations)
+- [unDraw](https://undraw.co/illustrations)
 
-## Development Tool
-  * [Firebase Console: Analytic, Auth, Crashlatic, Notification](https://console.firebase.google.com/?pli=1)
-  * [Posthog: Analytic](https://us.posthog.com/project)
-  * [Appsflyer: Events](https://hq1.appsflyer.com/apps)
-  * [Supabase: Auth, Database, storage](https://supabase.com/dashboard)
-  * [Resend: Send Mail](https://resend.com/emails)
-  * [Vercel: Deployment](https://vercel.com/)
-  * [Clerk: Authentication](https://dashboard.clerk.com/apps)
-  * [GitHub:Version Control](https://github.com/)
-  * [Stitch: Design](https://stitch.withgoogle.com/)
-    
-    
-## Chrome Extension
-  * Free VPN & Proxy For Chrome - VPNLY
-  * GoFullPage - Full Page Screen Capture
-  * Medium Unlock
-  * Price History - Price Tracker
-  * uBlock Origin Lite
-  * WA Web Plu
-  * WebCRX
-    
-    
+---
 
+## 🔧 Tools & Utilities
 
+### 🖼️ Images & Media
+
+| Tool | Purpose |
+|------|---------|
+| [OnlineConverter](https://www.onlineconverter.com/video-to-gif) | Video → GIF |
+| [Hnet](https://hnet.com/video-to-gif) | Video → GIF |
+| [TinyPNG](https://tinypng.com/) | Compress images |
+| [ResizeImage](https://resizeimage.com/) | Resize an image |
+| [Bulk Resize Photos](https://bulkresizephotos.com/en?type=exact&width=1242&height=2688) | Resize many images at once |
+| [Online PNG Tools](https://onlinepngtools.com/crop-png) | Crop PNG |
+| [FilesMerge](https://www.filesmerge.com/merge-images) | Merge images horizontally |
+| [AppStoreScreenshot](https://www.appstorescreenshot.com/) | Store screenshot creator |
+| [FreeLogoServices](https://www.freelogoservices.com/) | Logo creator |
+| [Logo.com](https://app.logo.com/editor/preview?editing_logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19&logo=logo_8ac6ce10-7d5c-41f1-8843-c54e08548d19) | App logo editor |
+
+### 📧 Testing — Email & OTP
+
+| Tool | Purpose |
+|------|---------|
+| [Mailinator](https://www.mailinator.com/) | Disposable email |
+| [Yopmail](https://yopmail.com/en/wm) | Disposable email |
+| [ReceiveFreeSMS](http://receivefreesms.com/) | OTP testing |
+| [FreeOnlinePhone](https://www.freeonlinephone.org/) | OTP testing |
+
+### 🚚 Distribution, Ads & APIs
+
+| Tool | Purpose |
+|------|---------|
+| [Diawi](https://www.diawi.com/) | Upload APK/IPA & share link |
+| [AdMob](https://admob.google.com/home/) | Mobile ads |
+| [app-ads.txt](https://www.app-ads-txt.com/appadstxt/edit) | Ads file generator |
+| [Mockable](https://www.mockable.io/a/#/space/demo5424678/rest) | Mock APIs |
+| [Vysor](https://www.vysor.io/download/) | Phone screen mirroring |
+| [Mock Locations](https://play.google.com/store/apps/details?id=ru.gavrikov.mocklocations&hl=en_IN&gl=US) | Fake GPS location |
+| [Charles Proxy](https://www.charlesproxy.com/download/) | Inspect API calls |
+
+<details>
+<summary><b>🔍 Charles Proxy setup</b></summary>
+
+1. Connect phone and Mac to the **same network**, and set the phone's Wi-Fi proxy to your Mac's IP.
+2. On the phone, open **`chls.pro/ssl`**, download the CA certificate, and install it as a **CA certificate**.
+3. In Charles:
+   - **SSL Proxying** → add `*` and enable
+   - **macOS Proxy** → disable
+   - **Allow List** → enable and add `*`
+
+</details>
+
+---
+
+## 🎨 Flutter UI Inspiration
+
+- [Flutter UI Challenges](https://github.com/lohanidamodar/flutter_ui_challenges)
+- [Flutter UI Challenges (fork)](https://github.com/avirias/flutter_ui_challenges)
+- [Awesome Flutter — Solido](https://github.com/Solido/awesome-flutter)
+- [Awesome Flutter — basarozcan](https://github.com/basarozcan/awesome-flutter)
+- [Awesome Flutter — avirias](https://github.com/avirias/awesome-flutter)
+- [Flutter UI Kit](https://github.com/avirias/Flutter-UI-Kit)
+- [Awesome Flutter Packages](https://github.com/leisim/awesome-flutter-packages)
+- [Best Flutter UI Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates)
+- [Flutter Awesome Design Pages](https://github.com/kalismeras61/flutter_awesome_design_pages)
+- [Flutter Apps](https://github.com/pacifio/flutter_apps)
+
+---
+
+## 🤖 AI Coding Assistants
+
+- [ChatGPT](https://chat.openai.com/)
+- [Cursor](https://www.cursor.com/)
+- [DeepSeek](https://chat.deepseek.com/)
+- [Claude](https://claude.ai/new)
+
+---
+
+## 🧩 Claude Skills
+
+Ready-made skills and agent projects you can hand to Claude Code.
+
+| Skill | What it does |
+|-------|--------------|
+| [📸 Claude Photo Sorter](#-claude-photo-sorter) | AI sorts your camera roll into folders and finds duplicates |
+
+<!--
+  To add a skill: add a row to the table above, then copy the card below
+  (from "### " down to the "<br>") and fill in the name, link, image and description.
+-->
+
+### 📸 Claude Photo Sorter
+
+<a href="https://github.com/kairothq/claude-photo-sorter">
+  <img src="https://raw.githubusercontent.com/kairothq/claude-photo-sorter/0d08676b52eceeb06ed8a74c412b2e986a289f4c/docs/preview.gif" alt="Claude Photo Sorter dashboard sorting a camera roll" width="700">
+</a>
+
+Point Claude at your camera roll and it looks at every photo and video, sorts them into folders like Selfies, Food, Travel and Screenshots, and moves duplicates to a `_Review` folder.
+It runs locally with a live dashboard, never touches your originals, and uses your Claude plan with no API key.
+
+🔗 **Repo:** [kairothq/claude-photo-sorter](https://github.com/kairothq/claude-photo-sorter) &nbsp;·&nbsp; 🚀 **Setup:** run `claude`, then paste `Set up and open https://github.com/kairothq/claude-photo-sorter`
+
+`photos` · `duplicates` · `local` · `dashboard`
+
+<br>
+
+---
+
+## 🏗️ Development Platforms
+
+| Platform | Use |
+|----------|-----|
+| [Firebase Console](https://console.firebase.google.com/) | Analytics, Auth, Crashlytics, Notifications |
+| [PostHog](https://us.posthog.com/project) | Product analytics |
+| [AppsFlyer](https://hq1.appsflyer.com/apps) | Event attribution |
+| [Supabase](https://supabase.com/dashboard) | Auth, Database, Storage |
+| [Resend](https://resend.com/emails) | Transactional email |
+| [Vercel](https://vercel.com/) | Deployment |
+| [Clerk](https://dashboard.clerk.com/apps) | Authentication |
+| [GitHub](https://github.com/) | Version control |
+| [Stitch](https://stitch.withgoogle.com/) | UI design |
+
+---
+
+## 💻 Software & Chrome Extensions
+
+### Software
+
+- [FileCR — Free Software](https://filecr.com/en/?id=666012000000)
+- [DiskGenius — Partition Manager](https://filecr.com/windows/diskgenius/)
+
+### Chrome Extensions
+
+- [uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) / uBlock Origin Lite
+- [WA Web Plus](https://wawplus.com) — WhatsApp Web blur
+- [FlashCart](https://chromewebstore.google.com/detail/flashcart/behajodknfkalocmakpbpapalblbinok)
+- [QuillBot](https://chromewebstore.google.com/detail/quillbot-ai-writing-and-g/iidnbdjijdkbmajdffnidomddglmieko)
+- [Flipkart & Amazon Flash Sale](https://chromewebstore.google.com/detail/flipkart-amazon-flash-sal/jdndlnfepifglbjmdmplkjlohafgjfak)
+- Free VPN & Proxy — VPNLY
+- GoFullPage — Full Page Screen Capture
+- Medium Unlock
+- Price History — Price Tracker
+- WebCRX
+
+---
+
+<div align="center">
+
+**Made with ❤️ for faster Flutter development**
+
+</div>

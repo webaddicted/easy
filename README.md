@@ -153,7 +153,7 @@ flutter run --flavor production    # Specific flavor
 
 | Platform | Command |
 |----------|---------|
-| Android APK | `flutter build apk` |
+| Android APK | `flutter build apk , flutter build apk --debug ,  flutter build apk --release` |
 | Android APK (flavor) | `flutter build apk --flavor production` |
 | Android App Bundle | `flutter build appbundle` |
 | iOS | `flutter build ios` |
